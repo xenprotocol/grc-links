@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your 90-day governance checklist — The GRC Architect</title>
+<style>
+  :root{--bg:#04101c;--panel:#091523;--line:#22364b;--ink:#f5f6f2;--muted:#a6b4c2;--gold:#d8a838}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Inter,Roboto,sans-serif}
+  .wrap{max-width:720px;margin:0 auto;padding:26px 22px 70px}
+  .rule{height:6px;background:var(--gold);margin:0 -22px 26px}
+  .kicker{font:600 12px/1.4 ui-monospace,Menlo,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+  h1{font-size:clamp(30px,7vw,44px);line-height:1.08;letter-spacing:-.02em;margin:14px 0 16px}
+  p{color:var(--muted);font-size:19px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:24px;margin:24px 0}
+  .btn{display:inline-block;padding:16px 20px;border-radius:8px;background:var(--gold);color:#081018;font-weight:700;text-decoration:none;font-size:19px}
+  .btn.ghost{background:transparent;border:1px solid var(--gold);color:var(--gold);font-size:17px;margin-top:12px}
+  a{color:var(--gold)}
+  ul{color:var(--muted);padding-left:20px}
+  li{margin:6px 0}
+  footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);padding-top:18px;margin-top:26px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="rule"></div>
+  <div class="kicker">Confirmed · Your checklist is ready</div>
+  <h1>Here is your 90-day governance checklist.</h1>
+  <p>One PDF, straight from The GRC Architect, Second Edition (2026).</p>
+
+  <div class="card">
+    <a class="btn" href="files/grc-architect-sample-90day.pdf">Download the checklist (PDF) →</a>
+    <p style="font-size:14px;margin:14px 0 0">If the button does not open, copy this link: <span id="u"></span></p>
+  </div>
+
+  <p><strong style="color:var(--ink)">What is inside the full book:</strong></p>
+  <ul>
+    <li>Governance architecture, risk registers, Statement of Applicability, internal audit lifecycle</li>
+    <li>Operational resilience and tabletop exercises against the real reporting clocks</li>
+    <li>DORA, NIS2, CRA and EU AI Act deadlines — dated and sourced (December 2026 revision)</li>
+    <li>40+ fillable templates in the free companion repository</li>
+  </ul>
+
+  <p>
+    <a class="btn" href="https://www.amazon.com/dp/B0G44BCZ4P">The GRC Architect — Second Edition, 614 pp →</a><br>
+    <a class="btn ghost" href="https://www.amazon.com/dp/B0HF872LM1">LLM Penetration Testing &amp; AI Security →</a>
+  </p>
+
+  <p style="font-size:14px">One question: which template do you need next — risk register, SoA, or audit report? Reply to the confirmation email and tell me.</p>
+
+  <footer>Thomas Hendriksen, CISSP · The GRC Architect — Second Edition · Evidence, not theater. Not legal advice.</footer>
+</div>
+<script>
+  document.getElementById("u").textContent = location.origin + location.pathname.replace(/confirmed\.html$/, "") + "files/grc-architect-sample-90day.pdf";
+</script>
+</body>
+</html>
